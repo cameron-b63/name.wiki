@@ -1,5 +1,5 @@
 * [Home](home.md)
-* [Project Standing](Project Standing.md)
+* [Project Standing](Project-Standing.md)
 * Modules
   * [name-const](name-const.md)
   * [name-as](name-as.md)
