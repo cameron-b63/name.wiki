@@ -1,5 +1,5 @@
 * [Home](home.md)
-Project Standing
+* [Project Standing](project_standing.md)
 name-const
 name-as
 name-ln
