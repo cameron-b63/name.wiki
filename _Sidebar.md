@@ -1,4 +1,4 @@
-* [Home](wiki)
+* [Home](~)
 * [Project Standing](Project-Standing)
 * [Modules](modules)
   * [name-const](name-const)
